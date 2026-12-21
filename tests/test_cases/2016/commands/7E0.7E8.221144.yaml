@@ -6,3 +6,27 @@ test_cases:
 - expected_values:
     SONIC_CABIN_AC_HIGH_SIDE_V: 0.88
   response: 7E8046211442C
+- expected_values:
+    SONIC_CABIN_AC_HIGH_SIDE_V: 1.2
+  response: 7E8046211443C
+- expected_values:
+    SONIC_CABIN_AC_HIGH_SIDE_V: 1.28
+  response: '7E80462114440'
+- expected_values:
+    SONIC_CABIN_AC_HIGH_SIDE_V: 1.34
+  response: '7E80462114443'
+- expected_values:
+    SONIC_CABIN_AC_HIGH_SIDE_V: 1.36
+  response: '7E80462114444'
+- expected_values:
+    SONIC_CABIN_AC_HIGH_SIDE_V: 1.4
+  response: '7E80462114446'
+- expected_values:
+    SONIC_CABIN_AC_HIGH_SIDE_V: 1.46
+  response: '7E80462114449'
+- expected_values:
+    SONIC_CABIN_AC_HIGH_SIDE_V: 1.48
+  response: 7E8046211444A
+- expected_values:
+    SONIC_CABIN_AC_HIGH_SIDE_V: 1.54
+  response: 7E8046211444D
