@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.221141
+test_cases:
+- expected_values:
+    SONIC_IGN_1_V: 13.7
+  response: '7E80462114189'
+- expected_values:
+    SONIC_IGN_1_V: 13.8
+  response: 7E8046211418A
+- expected_values:
+    SONIC_IGN_1_V: 13.9
+  response: 7E8046211418B
+- expected_values:
+    SONIC_IGN_1_V: 14
+  response: 7E8046211418C
+- expected_values:
+    SONIC_IGN_1_V: 14.1
+  response: 7E8046211418D
+- expected_values:
+    SONIC_IGN_1_V: 14.4
+  response: '7E80462114190'
+- expected_values:
+    SONIC_IGN_1_V: 14.8
+  response: '7E80462114194'

@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.222434
+test_cases:
+- expected_values:
+    SONIC_ECM_AXLE_TQ_DRIVER_REQ: -281
+  response: 7E80562243456ED
+- expected_values:
+    SONIC_ECM_AXLE_TQ_DRIVER_REQ: -183
+  response: 7E805622434574F
+- expected_values:
+    SONIC_ECM_AXLE_TQ_DRIVER_REQ: -98
+  response: 7E80562243457A4
+- expected_values:
+    SONIC_ECM_AXLE_TQ_DRIVER_REQ: -51
+  response: 7E80562243457D3
+- expected_values:
+    SONIC_ECM_AXLE_TQ_DRIVER_REQ: -43
+  response: 7E80562243457DB
+- expected_values:
+    SONIC_ECM_AXLE_TQ_DRIVER_REQ: 14
+  response: '7E8056224345814'
+- expected_values:
+    SONIC_ECM_AXLE_TQ_DRIVER_REQ: 313
+  response: 7E805622434593F
+- expected_values:
+    SONIC_ECM_AXLE_TQ_DRIVER_REQ: 422
+  response: 7E80562243459AC
+- expected_values:
+    SONIC_ECM_AXLE_TQ_DRIVER_REQ: 427
+  response: 7E80562243459B1
+- expected_values:
+    SONIC_ECM_AXLE_TQ_DRIVER_REQ: 594
+  response: 7E8056224345A58
