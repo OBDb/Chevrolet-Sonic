@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.220042
+test_cases:
+- expected_values:
+    SONIC_CTRL_MODULE_V: 13.711
+  response: 7E805620042358F
+- expected_values:
+    SONIC_CTRL_MODULE_V: 13.752
+  response: 7E80562004235B8
+- expected_values:
+    SONIC_CTRL_MODULE_V: 13.808
+  response: 7E80562004235F0
+- expected_values:
+    SONIC_CTRL_MODULE_V: 13.815
+  response: 7E80562004235F7
+- expected_values:
+    SONIC_CTRL_MODULE_V: 13.925
+  response: '7E8056200423665'
+- expected_values:
+    SONIC_CTRL_MODULE_V: 14.014
+  response: 7E80562004236BE
+- expected_values:
+    SONIC_CTRL_MODULE_V: 14.138
+  response: 7E805620042373A
+- expected_values:
+    SONIC_CTRL_MODULE_V: 14.415
+  response: 7E805620042384F
+- expected_values:
+    SONIC_CTRL_MODULE_V: 14.449
+  response: '7E8056200423871'
+- expected_values:
+    SONIC_CTRL_MODULE_V: 14.807
+  response: 7E80562004239D7

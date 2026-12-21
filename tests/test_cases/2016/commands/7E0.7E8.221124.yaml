@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221124
+test_cases:
+- expected_values:
+    SONIC_ECM_BRAKE_PEDAL_POS: 80
+  response: '7E80462112450'
+- expected_values:
+    SONIC_ECM_BRAKE_PEDAL_POS: 220
+  response: 7E804621124DC
+- expected_values:
+    SONIC_ECM_BRAKE_PEDAL_POS: 252
+  response: 7E804621124FC

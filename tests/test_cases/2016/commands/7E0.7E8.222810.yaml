@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.222810
+test_cases:
+- expected_values:
+    SONIC_THROTTLE_POS_CALC: 0
+  response: '7E80462281000'
+- expected_values:
+    SONIC_THROTTLE_POS_CALC: 0.78431
+  response: '7E80462281002'
+- expected_values:
+    SONIC_THROTTLE_POS_CALC: 14.90196
+  response: '7E80462281026'
+- expected_values:
+    SONIC_THROTTLE_POS_CALC: 16.86275
+  response: 7E8046228102B
+- expected_values:
+    SONIC_THROTTLE_POS_CALC: 18.43137
+  response: 7E8046228102F
