@@ -7,6 +7,12 @@ test_cases:
     SONIC_THROTTLE_POS_CALC: 0.78431
   response: '7E80462281002'
 - expected_values:
+    SONIC_THROTTLE_POS_CALC: 5.4902
+  response: 7E8046228100E
+- expected_values:
+    SONIC_THROTTLE_POS_CALC: 14.5098
+  response: '7E80462281025'
+- expected_values:
     SONIC_THROTTLE_POS_CALC: 14.90196
   response: '7E80462281026'
 - expected_values:
@@ -15,3 +21,12 @@ test_cases:
 - expected_values:
     SONIC_THROTTLE_POS_CALC: 18.43137
   response: 7E8046228102F
+- expected_values:
+    SONIC_THROTTLE_POS_CALC: 25.88235
+  response: '7E80462281042'
+- expected_values:
+    SONIC_THROTTLE_POS_CALC: 33.72549
+  response: '7E80462281056'
+- expected_values:
+    SONIC_THROTTLE_POS_CALC: 72.15686
+  response: 7E804622810B8

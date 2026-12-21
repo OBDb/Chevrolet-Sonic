@@ -4,8 +4,5 @@ test_cases:
     SONIC_AC_HIGH_SIDE_P: 76.76
   response: '7E80462156426'
 - expected_values:
-    SONIC_AC_HIGH_SIDE_P: 78.78
-  response: '7E80462156427'
-- expected_values:
-    SONIC_AC_HIGH_SIDE_P: 80.8
-  response: '7E80462156428'
+    SONIC_AC_HIGH_SIDE_P: 141.4
+  response: '7E80462156446'

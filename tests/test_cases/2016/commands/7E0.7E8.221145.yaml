@@ -1,32 +1,8 @@
 command_id: 7E0.7E8.221145
 test_cases:
 - expected_values:
-    SONIC_HEATED_OXYGEN_SENS: 4
-  response: '7E80462114504'
+    SONIC_HEATED_OXYGEN_SENS: 0
+  response: '7E80462114500'
 - expected_values:
-    SONIC_HEATED_OXYGEN_SENS: 40
-  response: '7E80462114528'
-- expected_values:
-    SONIC_HEATED_OXYGEN_SENS: 111
-  response: 7E8046211456F
-- expected_values:
-    SONIC_HEATED_OXYGEN_SENS: 157
-  response: 7E8046211459D
-- expected_values:
-    SONIC_HEATED_OXYGEN_SENS: 166
-  response: 7E804621145A6
-- expected_values:
-    SONIC_HEATED_OXYGEN_SENS: 178
-  response: 7E804621145B2
-- expected_values:
-    SONIC_HEATED_OXYGEN_SENS: 179
-  response: 7E804621145B3
-- expected_values:
-    SONIC_HEATED_OXYGEN_SENS: 181
-  response: 7E804621145B5
-- expected_values:
-    SONIC_HEATED_OXYGEN_SENS: 185
-  response: 7E804621145B9
-- expected_values:
-    SONIC_HEATED_OXYGEN_SENS: 205
-  response: 7E804621145CD
+    SONIC_HEATED_OXYGEN_SENS: 207
+  response: 7E804621145CF

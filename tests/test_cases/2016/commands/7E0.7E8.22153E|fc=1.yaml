@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     SONIC_EOT_2: null
   response: 7E80462153E00
+- expected_values:
+    SONIC_EOT_2: 0
+  response: 7E80462153E28

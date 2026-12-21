@@ -1,32 +1,14 @@
 command_id: 7E0.7E8.220010|fc=1
 test_cases:
 - expected_values:
-    SONIC_MAF: 3.09
-  response: '7E8056200100135'
-- expected_values:
-    SONIC_MAF: 3.11
-  response: '7E8056200100137'
-- expected_values:
-    SONIC_MAF: 3.23
-  response: '7E8056200100143'
-- expected_values:
-    SONIC_MAF: 5.65
-  response: '7E8056200100235'
-- expected_values:
-    SONIC_MAF: 5.96
-  response: '7E8056200100254'
-- expected_values:
-    SONIC_MAF: 11.84
-  response: 7E80562001004A0
-- expected_values:
-    SONIC_MAF: 14.92
-  response: 7E80562001005D4
+    SONIC_MAF: 3.03
+  response: 7E805620010012F
 - expected_values:
     SONIC_MAF: 15.42
   response: '7E8056200100606'
 - expected_values:
-    SONIC_MAF: 17.32
-  response: 7E80562001006C4
+    SONIC_MAF: 30.66
+  response: 7E8056200100BFA
 - expected_values:
     SONIC_MAF: 31.22
   response: 7E8056200100C32
