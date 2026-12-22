@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.220042
 test_cases:
 - expected_values:
-    SONIC_CTRL_MODULE_V: 13.684
-  response: '7E8056200423574'
+    SONIC_CTRL_MODULE_V: 13.374
+  response: 7E805620042343E
 - expected_values:
     SONIC_CTRL_MODULE_V: 13.815
   response: 7E80562004235F7

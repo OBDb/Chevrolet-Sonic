@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.220010|fc=1
 test_cases:
 - expected_values:
-    SONIC_MAF: 3.03
-  response: 7E805620010012F
+    SONIC_MAF: 1.87
+  response: 7E80562001000BB
 - expected_values:
     SONIC_MAF: 15.42
   response: '7E8056200100606'
